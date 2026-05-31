@@ -1,0 +1,46 @@
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Dependências instaladas
+*.egg-info/
+dist/
+build/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Logs
+*.log
+
+# Cache local do pytest
+.pytest_cache/
+.coverage
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.backup
